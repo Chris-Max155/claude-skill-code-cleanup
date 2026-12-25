@@ -1,3 +1,6 @@
+> **原作出處**
+> 本 repo 是 fork(複製)自 [Hao0321/claude-skill-code-cleanup](https://github.com/Hao0321/claude-skill-code-cleanup)。版權所有：Hao0321 contributors，採 MIT 授權。
+
 # Code Cleanup + Benchmark-Driven R&D
 
 兩個可安裝到 Codex 或 Claude Code 的工程 Skills：
