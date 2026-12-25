@@ -1,3 +1,6 @@
+> **原作出處**
+> claude-skill-code-cleanup 是引用自 [Hao0321/claude-skill-code-cleanup](https://github.com/Hao0321/claude-skill-code-cleanup)（原作者 GitHub 帳號：Hao0321，原始專案名稱：claude-skill-code-cleanup）。版權所有 Hao0321 contributors，採 MIT 授權。
+
 # Code Cleanup + Benchmark-Driven R&D
 
 兩個可安裝到 Codex 或 Claude Code 的工程 Skills：
